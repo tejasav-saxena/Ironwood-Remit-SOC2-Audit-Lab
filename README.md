@@ -18,7 +18,6 @@ The project follows a fictional fintech SaaS organization throughout its SOC 2 j
 
 Unlike a purely theoretical case study, this project incorporates interactive compliance tools, risk assessments, control testing workpapers, simulated audit evidence and audit management workflows.
 
-## Live Demonstration
 
 ## Live Demonstration
 
