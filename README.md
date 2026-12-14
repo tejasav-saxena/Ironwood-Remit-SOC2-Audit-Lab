@@ -1,10 +1,14 @@
 # Ironwood Remit | SOC 2 Type II Implementation & IT Audit Simulation Lab
 
-![SOC 2](https://img.shields.io/badge/Framework-SOC%202-blue)
-![GRC](https://img.shields.io/badge/Domain-GRC-green)
-![IT Audit](https://img.shields.io/badge/Domain-IT%20Audit-orange)
-![Project](https://img.shields.io/badge/Project-Simulation-purple)
-![GitHub Pages](https://img.shields.io/badge/Deployment-GitHub%20Pages-black)
+[![SOC 2](https://img.shields.io/badge/Framework-SOC%202-blue?style=for-the-badge)](#soc-2-implementation-lifecycle)
+
+[![GRC](https://img.shields.io/badge/Domain-GRC-green?style=for-the-badge)](#governance-risk-and-compliance)
+
+[![IT Audit](https://img.shields.io/badge/Domain-IT%20Audit-orange?style=for-the-badge)](#it-audit-and-assurance)
+
+[![Project](https://img.shields.io/badge/Project-Simulation-purple?style=for-the-badge)](#project-overview)
+
+[![Live Demo](https://img.shields.io/badge/Deployment-Live%20Demo-black?style=for-the-badge&logo=github)](https://tejasav-saxena.github.io/Ironwood-Remit-SOC2-Audit-Lab/)
 
 ## Project Overview
 
@@ -16,9 +20,11 @@ Unlike a purely theoretical case study, this project incorporates interactive co
 
 ## Live Demonstration
 
-[Launch the Interactive SOC 2 Audit Lab](./lab.html)
+## Live Demonstration
 
-[Explore the Complete Implementation Roadmap](./index.html)
+[![Launch Audit Lab](https://img.shields.io/badge/Launch-Interactive%20Audit%20Lab-2ea44f?style=for-the-badge)](https://tejasav-saxena.github.io/Ironwood-Remit-SOC2-Audit-Lab/lab.html)
+
+[![Explore Roadmap](https://img.shields.io/badge/Explore-SOC%202%20Roadmap-0078D4?style=for-the-badge)](https://tejasav-saxena.github.io/Ironwood-Remit-SOC2-Audit-Lab/)
 
 ## Business Problem
 
