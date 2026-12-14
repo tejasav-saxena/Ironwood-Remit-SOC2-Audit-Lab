@@ -327,12 +327,12 @@ This project does not constitute an actual SOC 2 audit, attestation report or ce
 - Expanded audit workpapers
 - Automated management reporting
 
-## Author
 
-**Tejasav Saxena**
 
-MCA — Cybersecurity | CompTIA Security+ Certified
+## About the Author
 
-Information Security | GRC | IT Audit | Security Compliance
+### Tejasav Saxena
+
+**Information Security Professional | Ex-Salesforce Intern | CompTIA Security+ Certified | MCA Cybersecurity**
 
 Developed as a professional portfolio project to demonstrate practical understanding of SOC 2 implementation, information security governance and technology assurance.
